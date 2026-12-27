@@ -3,6 +3,8 @@
 A self-paced, 7-day course for learning to build real software with coding agents. Each day is one self-contained HTML page: a short plain-English lesson, interactive explainers, and a guided build you can finish in under an hour.
 
 **Created by [Suhaib Fida](https://suhaibfida.dev)**
+<img width="1299" height="569" alt="image" src="https://github.com/user-attachments/assets/22cc5631-325c-412a-bb34-9d7349a3590f" />
+
 
 - Website: <https://suhaibfida.dev>
 - GitHub: <https://github.com/suhaibfida>
